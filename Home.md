@@ -39,3 +39,7 @@ _Eventos Privados:_
 Muito similar a página "Eventos Públicos", essa lauda tem o interesse de apresentar eventos privados próximo a você e que talvez seja do seu interesse. Para participar desse tipo de evento, você deverá pedir acesso ao organizador deste evento. 
 Caso garanta o acesso, meus parabéns, mas não fique tão feliz, pois você não poderá organizar tal evento. Porém, não se decepcione tem os eventos públicos!
 E aqui também terá o "corpo base".
+
+_Perfil:_
+
+Basicamente a página de perfil seria onde os usuários poderiam consultar os eventos nos quais estão envolvidos e em que categoria, além de permitir checar o dados de outros como nome, idade, cidade etc...
